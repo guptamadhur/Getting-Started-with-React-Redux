@@ -43,7 +43,7 @@ class ProductsPage extends React.Component {
               <h3 className="col-md-10">View Products</h3>
               <button
                 style={{background: "#FF9700" }}
-                className="ml-5 mb-2 btn btn-primary roundBtn"
+                className="ms-5 mb-2 btn btn-primary roundBtn"
                 onClick={() =>
                   this.setState({ redirectToAddProductPage: true })
                 }

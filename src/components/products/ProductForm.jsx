@@ -11,7 +11,7 @@ const ProductForm = ({
   errors = {}
 }) => {
   return (
-    <div className="p-4 w-25 ml-5 shadow p-4 mb-4 bg-light">
+    <div className="p-4 w-25 ms-5 shadow p-4 mb-4 bg-light">
       <form onSubmit={onSave}>
         <h2>{product.id ? "Edit" : "Add"} Product</h2>
         {errors.onSave && (
@@ -62,14 +62,14 @@ const ProductForm = ({
           <button
             type="submit"
             disabled={saving}
-            className="pl-4 pr-4 btn btn-primary roundBtn"
+            className="ps-4 pe-4 btn btn-primary roundBtn"
           >
             {saving ? "Saving..." : "Save"}
           </button>
           {/* TODO Reset button implementation */}
           <button
             type="reset"
-            className="ml-5 pl-4 pr-4 btn btn-primary roundBtn"
+            className="ms-5 ps-4 pe-4 btn btn-primary roundBtn"
           >
             Reset
           </button>
