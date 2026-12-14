@@ -37,7 +37,7 @@ class ImageUpload extends React.Component {
   render() {
     const { name, onChange, label, error } = this.props;
 
-    let wrapperClass = "form-group";
+    let wrapperClass = "mb-3";
     if (error && error.length > 0) {
       wrapperClass += " " + "has-error";
     }

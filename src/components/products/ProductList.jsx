@@ -20,7 +20,7 @@ const ProductList = ({ products, onDeleteClick }) => (
           <tr key={product.id}>
             <td>
               <a
-                className="btn btn-light font-weight-bold"
+                className="btn btn-light fw-bold"
                 href={"/product/" + product.slug}
               >
                 {product.image != "" ? (
@@ -40,14 +40,14 @@ const ProductList = ({ products, onDeleteClick }) => (
               <Link to={"/product/" + product.slug}>
                 <button
                   style={{}}
-                  className="pr-3 pl-3 btn btn-outline-info roundBtn"
+                  className="pe-3 ps-3 btn btn-outline-info roundBtn"
                 >
                   Edit
                 </button>
               </Link>
               <button
                 style={{}}
-                className="ml-2 pr-3 pl-3 btn btn-outline-info roundBtn"
+                className="ms-2 pe-3 ps-3 btn btn-outline-info roundBtn"
                 onClick={() => onDeleteClick(product)}
               >
                 Delete

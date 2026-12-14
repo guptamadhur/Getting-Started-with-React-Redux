@@ -82,7 +82,7 @@ class CartPage extends React.Component {
                                 {product.quantity > 0 ? (
                                   <button
                                     style={{}}
-                                    className="mr-1 btn btn-secondary btn-sm"
+                                    className="me-1 btn btn-secondary btn-sm"
                                     onClick={() => this.handleRemove(product)}
                                   >
                                     -
@@ -91,7 +91,7 @@ class CartPage extends React.Component {
                                   ""
                                 )}
                                 {product.quantity > 0 ? (
-                                  <span className="mr-3 ml-3">
+                                  <span className="me-3 ms-3">
                                     {product.quantity} in basket
                                   </span>
                                 ) : (
@@ -99,7 +99,7 @@ class CartPage extends React.Component {
                                 )}
                                 <button
                                   style={{}}
-                                  className="mr-1 btn btn-secondary btn-sm"
+                                  className="me-1 btn btn-secondary btn-sm"
                                   onClick={() => this.handleAdd(product)}
                                 >
                                   +
@@ -118,14 +118,14 @@ class CartPage extends React.Component {
                         <td></td>
                         <td></td>
                         <td>Sub-Total</td>
-                        <td className="text-right">{this.totalCount()} INR</td>
+                        <td className="text-end">{this.totalCount()} INR</td>
                       </tr>
                       <tr>
                         <td></td>
                         <td></td>
                         <td></td>
                         <td>Shipping</td>
-                        <td className="text-right">100 INR</td>
+                        <td className="text-end">100 INR</td>
                       </tr>
                       <tr>
                         <td></td>
@@ -134,7 +134,7 @@ class CartPage extends React.Component {
                         <td>
                           <strong>Total</strong>
                         </td>
-                        <td className="text-right">
+                        <td className="text-end">
                           <strong>{this.totalCount() + 100} INR</strong>
                         </td>
                       </tr>
@@ -145,12 +145,12 @@ class CartPage extends React.Component {
               <div className="col mb-2">
                 <div className="row">
                   <div className="col-sm-12  col-md-6">
-                    <button className="btn btn-block btn-light">
+                    <button className="btn w-100 btn-light">
                       <Link to={"/"}>Continue Shopping</Link>
                     </button>
                   </div>
-                  <div className="col-sm-12 col-md-6 text-right">
-                    <button className="btn btn-lg btn-block btn-success text-uppercase">
+                  <div className="col-sm-12 col-md-6 text-end">
+                    <button className="btn btn-lg w-100 btn-success text-uppercase">
                       Checkout
                     </button>
                   </div>

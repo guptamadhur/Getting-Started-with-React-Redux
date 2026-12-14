@@ -27,7 +27,7 @@ const CartList = ({ products, onAddClick, onRemoveClick }) => {
               {product.quantity > 0 ? (
                 <button
                   style={{}}
-                  className="mr-1 btn btn-secondary btn-sm"
+                  className="me-1 btn btn-secondary btn-sm"
                   onClick={() => onRemoveClick(product)}
                 >
                   -
@@ -36,13 +36,13 @@ const CartList = ({ products, onAddClick, onRemoveClick }) => {
                 ""
               )}
               {product.quantity > 0 ? (
-                <span className="mr-3 ml-3">{product.quantity} in basket</span>
+                <span className="me-3 ms-3">{product.quantity} in basket</span>
               ) : (
                 ""
               )}
               <button
                 style={{}}
-                className="mr-1 btn btn-secondary btn-sm"
+                className="me-1 btn btn-secondary btn-sm"
                 onClick={() => onAddClick(product)}
               >
                 +{product.quantity == 0 ? <span> Add</span> : ""}
