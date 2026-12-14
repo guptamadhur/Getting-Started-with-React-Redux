@@ -5,7 +5,7 @@ const products = [
     slug: "carrot-ooty",
     unit: "kilograms",
     price: "50",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -15,7 +15,7 @@ const products = [
     slug: "onion",
     unit: "kilogram",
     price: "55",
-    image: "../src/assets/onion.jpg",
+    image: "/assets/onion.jpg",
     description: "",
     quantity: 0
   },
@@ -25,7 +25,7 @@ const products = [
     slug: "lemon",
     unit: 1,
     price: "24",
-    image: "../src/assets/lemon.jpg",
+    image: "/assets/lemon.jpg",
     description: "",
     quantity: 0
   },
@@ -35,7 +35,7 @@ const products = [
     slug: "tomato-hybrid",
     unit: "kilograms",
     price: "65",
-    image: "../src/assets/tomato-hybrid.jpg",
+    image: "/assets/tomato-hybrid.jpg",
     description: "",
     quantity: 0
   },
@@ -45,7 +45,7 @@ const products = [
     slug: "react-redux-react-router-es6",
     unit: 1,
     price: "JavaScript",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -55,7 +55,7 @@ const products = [
     slug: "react-flux-building-applications",
     unit: 1,
     price: "JavaScript",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -65,7 +65,7 @@ const products = [
     slug: "writing-clean-code-humans",
     unit: 1,
     price: "Software Practices",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -75,7 +75,7 @@ const products = [
     slug: "architecting-applications-dotnet",
     unit: 1,
     price: "Software Architecture",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -85,7 +85,7 @@ const products = [
     slug: "career-reboot-for-developer-mind",
     unit: 1,
     price: "Career",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   },
@@ -95,21 +95,13 @@ const products = [
     slug: "web-components-shadow-dom",
     unit: 1,
     price: "HTML5",
-    image: "../src/assets/carrot-ooty.jpg",
+    image: "/assets/carrot-ooty.jpg",
     description: "",
     quantity: 0
   }
 ];
 
-const newProduct = {
-  id: null,
-  name: "",
-  unit: "",
-  price: "",
-  image: "",
-  description: "",
-  quantity: 0
-};
+const newProduct = require('./newProduct.json');
 
 // Using CommonJS style export so we can consume via Node (without using Babel-node)
 module.exports = {

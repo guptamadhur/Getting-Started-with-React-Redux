@@ -40,3 +40,7 @@ db.json
 
 # DB Credentials
 #dbCredentials.js
+
+/build/
+
+.env*
